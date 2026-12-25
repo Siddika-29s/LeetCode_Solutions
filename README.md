@@ -54,6 +54,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/Siddika-29s/LeetCode_Solutions/tree/master/0002-add-two-numbers) |
 | [0029-divide-two-integers](https://github.com/Siddika-29s/LeetCode_Solutions/tree/master/0029-divide-two-integers) |
+| [0319-bulb-switcher](https://github.com/Siddika-29s/LeetCode_Solutions/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Siddika-29s/LeetCode_Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Siddika-29s/LeetCode_Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0672-bulb-switcher-ii](https://github.com/Siddika-29s/LeetCode_Solutions/tree/master/0672-bulb-switcher-ii) |
@@ -402,4 +403,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Siddika-29s/LeetCode_Solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Siddika-29s/LeetCode_Solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
