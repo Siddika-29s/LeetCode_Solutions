@@ -70,6 +70,7 @@
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Siddika-29s/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Siddika-29s/LeetCode_Solutions/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3886-sum-of-sortable-integers](https://github.com/Siddika-29s/LeetCode_Solutions/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/Siddika-29s/LeetCode_Solutions/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -113,6 +114,7 @@
 | [3331-find-subtree-sizes-after-changes](https://github.com/Siddika-29s/LeetCode_Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Siddika-29s/LeetCode_Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Siddika-29s/LeetCode_Solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/Siddika-29s/LeetCode_Solutions/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Siddika-29s/LeetCode_Solutions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/Siddika-29s/LeetCode_Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Backtracking
@@ -327,6 +329,7 @@
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Siddika-29s/LeetCode_Solutions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [3360-stone-removal-game](https://github.com/Siddika-29s/LeetCode_Solutions/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/Siddika-29s/LeetCode_Solutions/tree/master/3894-traffic-signal-color) |
 ## Ordered Set
 |  |
 | ------- |
